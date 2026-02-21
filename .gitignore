@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (track code, not data)
+*.bin
+*.dat
+*.npy
+*.npz
+*.nwb
+data/
+raw/
+
+# Environments
+*.egg-info
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
